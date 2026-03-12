@@ -1,0 +1,79 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Secrets and local env
+.env
+.env.*
+*.pem
+*.key
+Snaplytics/.venv_rec/
+*.keystore
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.venv/
+.venv*/
+venv/
+env/
+*.egg-info/
+*.egg
+
+# Node / JS
+node_modules/
+**/node_modules/
+*_node_modules_bad/
+HeigenKiosk_node_modules_bad/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs and archives
+dist/
+build/
+coverage/
+*.zip
+*.tar
+*.gz
+
+# Django / local DB / logs
+*.sqlite3
+db.sqlite3
+*.log
+
+# React Native / Expo / Android generated files
+.expo/
+.gradle/
+.cxx/
+local.properties
+*.hprof
+*.keystore
+
+# IDE / platform artifacts
+*.iml
+
+# Project assets not for repo
+Assets/
+Snaplytics/electron-app/scripts/supabase-client.js
+Snaplytics/recommender/artifacts/
+Snaplytics/recommender/results/
+Snaplytics/recommender/models/
+Snaplytics/renewal/models/
+Snaplytics/renewal/outputs/
+Snaplytics/renewal/processed/
+Snaplytics/renewal/raw/
+
+
+# Keep documentation in Snaplytics tracked
+!Snaplytics/**/*.md
+!Snaplytics/**/docs/**
